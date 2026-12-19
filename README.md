@@ -1,10 +1,12 @@
 # Krittaya's Portfolio
 
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Personal%20Website-blue?style=for-the-badge" alt="Portfolio"/>
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Portfolio-Personal%20Website-E8DCC0?style=for-the-badge&labelColor=B8A77E&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/React-19-E8DCC0?style=for-the-badge&logo=react&logoColor=B8A77E&labelColor=F5F0E6" alt="React"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-E8DCC0?style=for-the-badge&logo=tailwindcss&logoColor=B8A77E&labelColor=F5F0E6" alt="Tailwind CSS"/>
 </p>
+
 
 <p align="center">
   <b>Welcome to my personal portfolio repository!</b>
