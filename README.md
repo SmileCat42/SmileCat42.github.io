@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://smilecat42.github.io/">
-    <img src="https://img.shields.io/badge/🌐_VIEW_LIVE_PORTFOLIO-Visit_Website-blue?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Click_Here-success?style=for-the-badge&logo=github" alt="Visit Portfolio"/>
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## 🌐 Live Website
 
 <p align="center">
-  <img src="[images/portfolio-preview.png](https://github.com/SmileCat42/SmileCat42.github.io/blob/main/src/assets/HP.png)" width="85%" alt="Portfolio Preview"/>
+  <img src="src/assets/HP.png" width="85%" alt="Portfolio Preview"/>
 </p>
 
 **Explore my portfolio:** 
