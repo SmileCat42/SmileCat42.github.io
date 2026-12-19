@@ -12,11 +12,13 @@
   A website showcasing my background, technical skills, and software development projects.
 </p>
 
+
 <p align="center">
   <a href="https://smilecat42.github.io/">
-    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Click_Here-success?style=for-the-badge&logo=github" alt="Visit Portfolio"/>
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Click_Here-FFD700?style=for-the-badge&logo=github&logoColor=black&labelColor=8B6914" alt="Visit Portfolio"/>
   </a>
 </p>
+
 
 ---
 
