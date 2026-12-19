@@ -1,12 +1,12 @@
-import instagram from '../assets/instagram.png'
-import facebook from '../assets/fb2.png'
-import github from '../assets/github.png'
-import youtube from '../assets/youtube.png'
+import instagram from '../assets/IconSocial/instagram.png'
+import facebook from '../assets/IconSocial/fb2.png'
+import github from '../assets/IconSocial/github.png'
+import youtube from '../assets/IconSocial/youtube.png'
 import { ExternalLink } from "lucide-react";
 import { Mail } from "lucide-react";
 import hi from '../assets/hi.png'
-import golfDark from "../assets/golf01.jpg"
-import golfLight from "../assets/golf02.jpg"
+import golfDark from "../assets/Me/golf01.jpg"
+import golfLight from "../assets/Me/golf02.jpg"
 import CV from "../assets/กฤตยา_ตันติชัยยกุล_CV.pdf"
 
 const Hero = ({ darkMode }) => {

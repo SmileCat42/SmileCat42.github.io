@@ -1,30 +1,42 @@
 import framer_motion from '../assets/framer_motion.png'
-import react from '../assets/react.png'
-import tailwind from '../assets/tailwind.png'
-import cc from '../assets/c++2.png'
-import java from '../assets/java3.png'
-import nest from '../assets/nest2.png'
-import jsf from '../assets/jsf.png'
-import cn from '../assets/cn2.png'
+import react from '../assets/IconSkill/react.png'
+import tailwind from '../assets/IconSkill/tailwind.png'
+import cc from '../assets/IconSkill/c++2.png'
+import java from '../assets/IconSkill/java3.png'
+import nest from '../assets/IconSkill/nest2.png'
+import jsf from '../assets/IconSkill/jsf.png'
+import cn from '../assets/IconSkill/cn2.png'
+import node from '../assets/IconSkill/node3.png'
+import express from '../assets/IconSkill/express2.png'
+import ts from '../assets/IconSkill/ts2.png'
+import js from '../assets/IconSkill/js2.png'
+import python from '../assets/IconSkill/python.png'
 
 const Skills = ({darkMode}) => {
     const skillsData = [
-        {name: 'framer motion', icon: framer_motion, level: 62,
-            color: 'from-yellow-300 to-amber-500'},
+        {name: 'Node.js', icon: node, level: 75,
+            color: 'from-green-300 to-green-500'},
+        {name: 'Express', icon: express, level: 59,
+            color: 'from-yellow-300 to-amber-500'}, 
+        {name: 'Typescript', icon: ts, level: 60,
+            color: 'from-teal-300 to-cyan-500'}, 
+        {name: 'JavaScript', icon: js, level: 67,
+            color: 'from-teal-300 to-cyan-500'},     
+        {name: 'Chinese Language', icon: cn, level: 65,
+            color: 'from-teal-300 to-cyan-500'},     
         {name: 'React', icon: react, level: 65,
             color: 'from-teal-300 to-cyan-500'},
         {name: 'Tailwind', icon: tailwind, level: 75,
             color: 'from-teal-300 to-cyan-500'},
         {name: 'C++', icon: cc, level: 80,
             color: 'from-green-300 to-green-500'},
+        {name: 'Python', icon: python, level: 78,
+            color: 'from-green-300 to-green-500'},
         {name: 'Java', icon: java, level: 80,
             color: 'from-green-300 to-green-500'},
         {name: 'Nest.js', icon: nest, level: 58,
             color: 'from-yellow-300 to-amber-500'},  
-        {name: 'Jakarta Face', icon: jsf, level: 75,
-            color: 'from-teal-300 to-cyan-500'}, 
-        {name: 'Chinese Language', icon: cn, level: 65,
-            color: 'from-teal-300 to-cyan-500'}, 
+        
     ];
 
   return (

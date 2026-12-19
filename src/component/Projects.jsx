@@ -1,9 +1,9 @@
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa'
-import project1 from '../assets/Project1.png'
-import project2 from '../assets/07.png'
-import project3 from '../assets/09.png'
-import project4 from '../assets/Project4.png'
-import project5 from '../assets/coming.jpg'
+import project1 from '../assets/Projects/Project1.png'
+import project2 from '../assets/Projects/Project2.png'
+import project3 from '../assets/Projects/Project3.png'
+import project4 from '../assets/Projects/Project4.png'
+import nodata from '../assets/Projects/coming.jpg'
 import { Link } from 'react-router-dom';
 
 const Projects = ({ darkMode }) => {
@@ -48,7 +48,7 @@ const Projects = ({ darkMode }) => {
             id: 5,
             title: 'DogTorCat — Team Project!👨‍👧‍👧',
             desc: 'A Software Engineering team project 4 people🤝  focused on analyzing requirements, designing system workflows, and developing a Veterinary Pet Clinic Management System.',
-            image: project5,
+            image: nodata,
             tags: ['Typescript', 'Javascript', 'Node.js', 'Express', 'React'],
             link: 'https://github.com/SmileCat42/pet-clinic-system'
 
@@ -57,7 +57,7 @@ const Projects = ({ darkMode }) => {
             id: 6,
             title: 'Examprep — MobileApp📱',
             desc: 'A cross-platform mobile application for learning and preparing for government Computer Technical Officer examinations, featuring a knowledge library, practice tests and performance tracking.',
-            image: project5,
+            image: nodata,
             tags: ['ReactNative', 'Expo', 'Typescript', 'Node.js', 'Express'],
             link: 'https://github.com/SmileCat42/pet-clinic-system'
 

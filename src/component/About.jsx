@@ -1,6 +1,6 @@
 import React from 'react'
-import golfDark from "../assets/golf06.png"
-import golfLight from "../assets/golf02.jpg"
+import golfDark from "../assets/Me/golf06.png"
+import golfLight from "../assets/Me/golf02.jpg"
 
 const About = ({darkMode}) => {
   return (
@@ -63,7 +63,7 @@ const About = ({darkMode}) => {
               Gender : LGBTQ (male at birth)<br/>
               Educated : Bachelor’s Degree in Chinese,<br/>
                  Faculty of Humanities and Social Sciences, Burapha University<br/>
-              Second Bachelor’s Degree (In Progress), Computer Science, Ramkhamhaeng University (Year 2)<br/>
+              Second Bachelor’s Degree (In Progress), Computer Science, Ramkhamhaeng University (Year 3)<br/>
           </p>
           <div
           className='flex flex-wrap justify-center
@@ -74,7 +74,7 @@ const About = ({darkMode}) => {
               data-aos='zoom-in'
               data-aos-delay='600'>
                   <div className='text-2xl sm:text-3xl
-                  lg:text-4xl font-bold text-yellow-500'>2+</div>
+                  lg:text-4xl font-bold text-yellow-500'>3+</div>
                   <div className={`text-xs sm:text-sm lg:text-base
                     ${darkMode ? 'text-gray-300' : 'text-gray-600'}`}>
                       Education
