@@ -1,16 +1,98 @@
-# React + Vite
+# Krittaya's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://img.shields.io/badge/Portfolio-Personal%20Website-blue?style=for-the-badge" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <b>Welcome to my personal portfolio repository!</b>
+  <br/>
+  A website showcasing my background, technical skills, and software development projects.
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<p align="center">
+  <a href="https://smilecat42.github.io/">
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Click_Here-success?style=for-the-badge&logo=github" alt="Visit Portfolio"/>
+  </a>
+</p>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌐 Live Website
 
-## Expanding the ESLint configuration
+**Explore my portfolio:** 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👉 https://smilecat42.github.io/
+
+Discover more about me, my technical abilities, and the projects I have developed.
+
+## 👩‍💻 About Me
+
+I am a Computer Science student with an interest in software development and web technologies.
+
+I enjoy learning new technologies, solving problems, and building applications that provide practical solutions.
+
+This portfolio was created to introduce myself and showcase my academic projects, technical skills, and development experience.
+
+## 🛠️ Technologies & Tools
+
+- **Frontend:** React, JavaScript, Tailwind CSS
+- **UI & Animation:** Framer Motion, AOS
+- **Routing:** React Router
+- **Email Integration:** EmailJS
+- **Build Tool:** Vite
+- **Deployment:** GitHub Pages
+
+## 🚀 Featured Projects
+
+Here are some projects featured in my portfolio:
+
+| Project | Technologies | Description |
+|---|---|---|
+| Course Online | JSP, MVC, MySQL | Online course and seat booking system |
+| Admin Mode | JSF, PrimeFaces, Jakarta EE | Administrative management system |
+| GIFT ME | NestJS, EJS, Tailwind CSS, JWT | E-commerce website for gifts and accessories |
+
+## ✨ Website Features
+
+- Personal profile and introduction
+- Technical skills and technology stack
+- Academic and personal projects showcase
+- Responsive website design
+- Animated user interface
+- Contact information
+
+## 💻 Run Locally
+
+To run this project on your local machine:
+
+```bash
+# Clone this repository
+git clone YOUR_REPOSITORY_URL
+
+# Navigate to the project directory
+cd YOUR_PROJECT_FOLDER
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+## 📬 Contact
+
+Thank you for visiting my portfolio!
+
+Feel free to explore my projects and connect with me.
+
+- **Portfolio:** https://smilecat42.github.io/
+- **GitHub:** https://github.com/SmileCat42
+
+---
+
+<p align="center">
+  Made with ❤️ by Krittaya
+</p>
