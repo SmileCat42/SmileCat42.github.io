@@ -2,8 +2,8 @@
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Personal%20Website-E8DCC0?style=for-the-badge&labelColor=B8A77E&logoColor=white" alt="Portfolio"/>
-  <img src="https://img.shields.io/badge/React-19-E8DCC0?style=for-the-badge&logo=react&logoColor=B8A77E&labelColor=F5F0E6" alt="React"/>
+  <img src="https://img.shields.io/badge/Portfolio-Personal%20Website-E8DCC0?style=for-the-badge&labelColor=fdeb8c&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/React-19-E8DCC0?style=for-the-badge&logo=react&logoColor=B8A77E&labelColor=fdeb8c" alt="React"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-E8DCC0?style=for-the-badge&logo=tailwindcss&logoColor=B8A77E&labelColor=F5F0E6" alt="Tailwind CSS"/>
 </p>
 
