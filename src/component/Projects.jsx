@@ -2,6 +2,8 @@ import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa'
 import project1 from '../assets/Project1.png'
 import project2 from '../assets/07.png'
 import project3 from '../assets/09.png'
+import project4 from '../assets/Project4.png'
+import project5 from '../assets/coming.jpg'
 import { Link } from 'react-router-dom';
 
 const Projects = ({ darkMode }) => {
@@ -31,6 +33,33 @@ const Projects = ({ darkMode }) => {
             image: project3,
             tags: ['EJS', 'Tailwind', 'JWT', 'SEO', 'CMS'],
             link: 'https://github.com/SmileCat42/WebProgramming/blob/master/Project3_Nestjs/views/index.ejs'
+
+        },
+        {
+            id: 4,
+            title: '华文书阁 — Node.js',
+            desc: 'A System Analysis and Design project focused on analyzing requirements, designing system architecture, modeling workflows, and developing a Chinese–Thai online bookstore.',
+            image: project4,
+            tags: ['Typescript', 'Javascript', 'Node.js', 'Express', 'Postgre'],
+            link: 'https://github.com/SmileCat42/chinese-bookstore'
+
+        },
+        {
+            id: 5,
+            title: 'DogTorCat — Team Project!👨‍👧‍👧',
+            desc: 'A Software Engineering team project 4 people🤝  focused on analyzing requirements, designing system workflows, and developing a Veterinary Pet Clinic Management System.',
+            image: project5,
+            tags: ['Typescript', 'Javascript', 'Node.js', 'Express', 'React'],
+            link: 'https://github.com/SmileCat42/pet-clinic-system'
+
+        },
+        {
+            id: 6,
+            title: 'Examprep — MobileApp📱',
+            desc: 'A cross-platform mobile application for learning and preparing for government Computer Technical Officer examinations, featuring a knowledge library, practice tests and performance tracking.',
+            image: project5,
+            tags: ['ReactNative', 'Expo', 'Typescript', 'Node.js', 'Express'],
+            link: 'https://github.com/SmileCat42/pet-clinic-system'
 
         },
     ]
